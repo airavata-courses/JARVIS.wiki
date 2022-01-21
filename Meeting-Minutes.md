@@ -1,3 +1,3 @@
 
 ## Assignment 1 Meetings
-- Jan 21
+- [Jan 21](https://github.com/airavata-courses/JARVIS/wiki/Jan-21-MoM)
