@@ -5,6 +5,7 @@
 ## Questions to ask
 - What all should be saved in user interaction data base
 - Should we use Google/Oauth Login process for assignment 1
+- Should all the micro services run on same system or on different systems
 
 ## Tasks done
 - Created napkin diagram
