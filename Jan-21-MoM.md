@@ -11,5 +11,15 @@
 - Discussed user flow
 - Discussed about the system architecture
 
+## Git policy
+- A main branch for Assignment(also have a dev branch)
+- Two branches for each micro service (one dev, one prod)
+- Changes from dev to prod will only be through PR(pull requests) and PR will be merged only if two other teammates approve it
+
+## Testing policy
+- Only manual test for this project
+
+Naming conventions refer to this [document](https://www.gnu.org/prep/standards/standards.html) 
+
 Deadline:
 feb 4th deadline
