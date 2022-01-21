@@ -11,6 +11,7 @@
 - Created napkin diagram
 - Discussed user flow
 - Discussed about the system architecture
+- Created a task list(backlog)
 
 ## Git policy
 - A main branch for Assignment(also have a dev branch)
