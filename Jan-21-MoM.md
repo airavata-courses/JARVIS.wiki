@@ -23,5 +23,12 @@
 
 Naming conventions refer to this [document](https://www.gnu.org/prep/standards/standards.html) 
 
+## Deliverable by (Jan 24)
+- Chanikya: Create docker instances and communication between them
+- Purna: RDB design
+- Manideep: S3 data conversion
+- Snehal: DB Access micro service
+
+
 Deadline:
 feb 4th deadline
