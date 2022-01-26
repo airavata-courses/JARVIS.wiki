@@ -16,5 +16,6 @@ Data Conversion to Json file and storing (static server).
 2. Changed our focus to extracted parameters.
 3. Storing extracted data into a json file instead of DB.
 4. Discussion on login auth mechanism.
+5. API sends http request and return the result
 
 
