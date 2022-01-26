@@ -11,7 +11,7 @@ DB access - store link in DB and accessing
 Login auth - Local Auth and token access
 Data Conversion to Json file and storing (static server).
 
-##Topic discussed: 
+## Topic discussed: 
 1. Extracted data doesn't contained temperature, humidity etc. It contains Reflectivity, Spectrum width and mean radial velocity.
 2. Changed our focus to extracted parameters.
 3. Storing extracted data into a json file instead of DB.
