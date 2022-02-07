@@ -9,7 +9,7 @@
 
 ## DBAccess API - UPDATED
 * http://localhost:8088/addUser (POST)- add user data 
-Inputs needed: {
+* Inputs needed: {
     "user_unique_id" : "Snehal",
     "status" : 1,
     "modified_by" : 123,
@@ -18,7 +18,7 @@ Inputs needed: {
 
 
 * http://localhost:8088/addUserSearchRecord (POST) - add user history data 
-Input needed :
+* Input needed :
 {
     "place_name" : "MN",
     "user_unique_id" : "Snehal",
@@ -28,7 +28,7 @@ Input needed :
 }
 
 * http://localhost:8088/getUserSearchHistory (GET)- add user history data
-{
+*Input Needed:{
     "user_unique_id" : "Snehal"
 }
 
