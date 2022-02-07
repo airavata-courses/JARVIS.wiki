@@ -7,7 +7,7 @@
 * http://localhost:8088/api/fetch_history - POST (Getting History data based on Logged in user)
 * http://localhost:8088/api/post_history - POST (Entry and update in history table)
 
-
+## DBAccess API - UPDATED
 * http://localhost:8088/addUser (POST)- add user data 
 Inputs needed: {
     "user_unique_id" : "Snehal",
