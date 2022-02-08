@@ -40,3 +40,10 @@ https://www.getpostman.com/collections/88b4fd5c61104463f5a3
 - http://127.0.0.1/api/login
 - http://127.0.0.1/api/logout
 - http://127.0.0.1/api/signup
+
+## Auth Server API's
+https://www.getpostman.com/collections/e36f64b1787ffda3260d
+
+- http://localhost/login_auth/login
+- http://localhost/login_auth/verify_token
+- http://localhost/login_auth/signup
