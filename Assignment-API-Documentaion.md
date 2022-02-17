@@ -1,3 +1,19 @@
+## API Output Standard
+* Success:
+```
+{
+    "status" : "success",
+    "session_id"  : "", etc
+}
+```
+* Failure:
+```
+{
+    "status" : "error",
+    "message"  : "" 
+}
+```
+
 ## DBAccess API
 * http://localhost:8088/api/users/{id} - GET (fetch one user resource)
 * http://localhost:8088/api/users  - POST (create new user)
