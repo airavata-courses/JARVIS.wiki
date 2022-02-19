@@ -17,4 +17,14 @@ Implementation:
 * Zookeeper
 
 Deliverables:
-* Kafka
+* Kafka - API
+* Zookeeper
+* Unit testcases - All kinds of cases
+* History -  All 3 API reply with success or failure message (search for scenarios)
+* Search - Handle success and failure scenarios
+* Login - Handle success and failure scenarios
+* Validate DB auth
+* Bring up Kubernetes for microservices
+* Standardize cache
+
+
