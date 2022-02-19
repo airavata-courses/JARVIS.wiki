@@ -1,7 +1,7 @@
 Updates:
 * Kubernetes working 
 * DBAccess auth is done - yet to validate 
-* JMeter working
+* JMeter working - Google plugin Blazemeter
 * Performance Management Parameters
 
 Performance Measure:
