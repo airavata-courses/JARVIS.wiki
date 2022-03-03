@@ -80,10 +80,18 @@ Output :
 
 
 * http://localhost:8088/getUserSearchHistory (GET)- add user history data
-*Input Needed:{
+*Input Needed:
+```{
     "user_unique_id" : "Snehal"
 }
 
+Output : {
+	"place_name": "KIND",
+	"data_link" "abcd",
+	"searched_time": "12/13/2021",
+	"location_searched_at": "09/12/2012" 
+	}
+```
 
 
 ## Login API's
