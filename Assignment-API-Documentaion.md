@@ -24,17 +24,33 @@
 * http://localhost:8088/api/post_history - POST (Entry and update in history table)
 
 ## DBAccess API - UPDATED
-* http://localhost:8088/addUser (POST)- add user data 
+* http://localhost:8088/addUser (POST)- add user data
+``` 
 * Inputs needed: {
     "user_unique_id" : "Snehal",
     "status" : 1,
     "modified_by" : 123,
     "modified_at" : " 2022-02-06 18:31:36"
 }
+Output : 
+{
+    "status" : "Success",
+    "message"  : "User Created" 
+}
+```
+* Error message
+```
+{
+    "status" : "Error",
+    "message"  : "User already exist" 
+}
+```
+
 
 
 * http://localhost:8088/addUserSearchRecord (POST) - add user history data 
 * Input needed :
+```
 {
     "place_name" : "MN",
     "user_unique_id" : "Snehal",
@@ -42,6 +58,26 @@
 	"searched_time" : "Hello",
     "location_searched_at" : " 2022-02-06 18:31:36"
 }
+{
+    "status" : "Success",
+    "message"  : "User History added" 
+}
+```
+* Error message if the location doesn't exist in list
+```
+{
+    "status" : "Error",
+    "message"  : "Location not exist" 
+}
+```
+* Error message : No user 
+```
+{
+    "status" : "Error",
+    "message"  : "User not found" 
+}
+```
+
 
 * http://localhost:8088/getUserSearchHistory (GET)- add user history data
 *Input Needed:{
