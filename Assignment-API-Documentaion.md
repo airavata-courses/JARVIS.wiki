@@ -27,7 +27,7 @@
 * http://localhost:8088/addUser (POST)- add user data
 ``` 
 * Inputs needed: {
-    "user_unique_id" : "Snehal",
+    "session_id" : "Snehal",
     "status" : 1,
     "modified_by" : 123,
     "modified_at" : " 2022-02-06 18:31:36"
@@ -53,7 +53,7 @@ Output :
 ```
 {
     "place_name" : "MN",
-    "user_unique_id" : "Snehal",
+    "session_id" : "Snehal",
     "data_link" : "C:temp",
 	"searched_time" : "Hello",
     "location_searched_at" : " 2022-02-06 18:31:36"
@@ -82,7 +82,7 @@ Output :
 * http://localhost:8088/getUserSearchHistory (GET)- add user history data
 *Input Needed:
 ```{
-    "user_unique_id" : "Snehal"
+    "session_id" : "Snehal"
 }
 
 Output : {
