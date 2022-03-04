@@ -79,7 +79,7 @@ Output :
 ```
 
 
-* http://localhost:8088/getUserSearchHistory (GET)- add user history data
+* http://localhost:8088/getUserSearchHistory (POST)- add user history data
 *Input Needed:
 ```{
     "session_id" : "Snehal"
