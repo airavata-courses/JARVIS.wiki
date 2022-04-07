@@ -6,7 +6,7 @@
 *  https://www.xsede.org/documents/10165/2374841/kubernetes.pdf/3e1f0d0e-9bb4-422b-a0de-d72770931d28
 *  https://www.digitalocean.com/community/tutorials/how-to-create-a-kubernetes-cluster-using-kubeadm-on-ubuntu-20-04
 
-## **CICD Setup on XSEDE Jetstream **
+## **CICD Setup on XSEDE Jetstream**
 * Jarvis-cd
  Steps to install jenkins:
 * https://railskey.wordpress.com/2016/04/21/install-jenkins-on-ubuntu/
