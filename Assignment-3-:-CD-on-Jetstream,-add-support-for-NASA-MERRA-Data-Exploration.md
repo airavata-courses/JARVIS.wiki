@@ -5,11 +5,22 @@
 *  https://www.digitalocean.com/community/tutorials/how-to-create-a-kubernetes-cluster-using-kubeadm-on-ubuntu-20-04
 
 ## **CICD Setup on XSEDE Jetstream Ubuntu 20.04**
-# Steps:
+ Steps to install jenkins:
 * https://railskey.wordpress.com/2016/04/21/install-jenkins-on-ubuntu/
 * Installed Java
 * Installed Jenkins
-* Setting up Jenkins for Github repo
+* Access on jarvis-cd:8080 port
+* Setting up Jenkins for Github repo.
 * Slave node: https://www.mirantis.com/blog/setting-external-openstack-testing-system-part-2/
-* Deployed build on jenkins vm (jarvis-cd) and images are placed in docker repo in (jarvis-master)vm.  
+* Deployed build on jenkins vm (jarvis-cd) and images are placed in docker repo in (jarvis-master)vm.
+Configuration
+* Cleaning up the previous build images.
+* Building docker images with new build number on jenkins vm.
+* Pushing images to jarvis-master and deploy kubernetes.
+* We are triggering the jobs jarvis_jenkins (master node) which will trigger the sub jobs jarvis-cd-new (slave node).
+  
+Plugin used in Jenkins:
+* Parameterized Trigger Pluin
+* Git Integration Plugin
+
 
