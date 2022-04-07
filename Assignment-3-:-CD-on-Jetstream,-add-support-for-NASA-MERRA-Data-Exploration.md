@@ -16,7 +16,7 @@
 * Setting up Jenkins for Github repo.
 * Slave node: https://www.mirantis.com/blog/setting-external-openstack-testing-system-part-2/
 * Deployed build on jenkins vm (jarvis-cd) and images are placed in docker repo in (jarvis-master)vm.
-## Jenkins Configuration
+## Jenkins Stages:
 * Cleaning up the previous build images.
 * Building docker images with new build number on jenkins vm.
 * Pushing images to jarvis-master and deploy kubernetes.
@@ -26,7 +26,7 @@
 * Parameterized Trigger Plugin
 * Git Integration Plugin
 
-CI/CD Architecture:
+Architecture:
 ![image](https://user-images.githubusercontent.com/89654540/162112653-1a55191a-a83b-4555-b8a4-50f3a65927bb.png)
 
 
