@@ -2,7 +2,6 @@
 ## **Deployed Custos on JetStream1**
 
 ## **Testing Strategies**
-* Testing Strategies:
 * UI Testing: 
  Cross verifying the API test results in UI 
 * API testing:
