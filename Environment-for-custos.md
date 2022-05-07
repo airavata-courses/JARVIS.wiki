@@ -4,6 +4,7 @@ We have install the following applications which are required for custos to run
 - /hashicorp/consul
 - /bitnami/postgresql
 - /bitnami/mysql
+we install various PV's to keep data in various databases persistent and all the databases can be assessed by multiple instances of databases
 
 ## Applications
 - certmanager
