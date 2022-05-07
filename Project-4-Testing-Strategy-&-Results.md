@@ -2,7 +2,8 @@
 ## **Deployed Custos on JetStream1**
 The following are the steps that we used to deploy custos
 - [Kubernetes cluster](https://github.com/airavata-courses/JARVIS/wiki/Deploying-kubernetes-cluster-using-rancher)
-- 
+- [Prepare cluster for custos](https://github.com/airavata-courses/JARVIS/wiki/Environment-for-custos)
+- [Deploying custos](https://github.com/airavata-courses/JARVIS/wiki/Building-and-deploying-custos)
 ## **Testing Strategies**
 * UI Testing: 
  Cross verifying the API test results in UI 
