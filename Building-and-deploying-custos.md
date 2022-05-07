@@ -4,3 +4,4 @@
 - All these images are pushed to docker hub to personal account
 ![image](https://user-images.githubusercontent.com/13479281/167273675-4ddc0be4-24dc-4dc4-b1d8-eaac437aa08e.png)
 - Once images are uploaded we deploy the images to the cluster using helm for that we need to have access to cluster master node via ssh
+![image](https://user-images.githubusercontent.com/13479281/167273935-1b2acfec-8570-4b34-beeb-67a571f7d427.png)
