@@ -1,4 +1,4 @@
-We have install the following applications which are required for custos to run
+We have install the following applications which are required for custos to run our master node is running at [skynet.chanikya.dev](https://skynet.chanikya.dev/)
 
 ### Before installing all applications we need to create few directories for databases
 - /hashicorp/consul
